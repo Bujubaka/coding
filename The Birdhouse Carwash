@@ -1,0 +1,72 @@
+<html>
+    <head>
+        <title>The Birdhouse Carwash</title>
+        <link rel="Stylesheet" href="Style.css">
+        <style>
+            .box {
+                background-color: bisque;
+                border: 0cap;
+                margin: 0px;
+                padding: 150px;
+                text-align: center;
+                border-radius: 20px;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>The Birdhouse Carwash.</h1>
+        <p>We provide many things such as car washing, waxing, and detailing. We also have a self-service area where you can wash your own car. Our staff is friendly and knowledgeable, and we are always happy to help you with any questions you may have. We look forward to serving you at The Birdhouse Carwash!</p>
+        <h2>BirdHouse Kitchen.</h2>
+        <p>We also have a kitchen where we serve delicious food and drinks. Our menu includes a variety of items such as sandwiches, salads, and smoothies. We use fresh ingredients and our food is made to order. Whether you're looking for a quick bite or a full meal, we have something for everyone at the BirdHouse Kitchen.</p>
+        <p>We offer foods like:
+            <ul>
+                <li>Fries.</li>
+                <li>Chicken Nuggets.</li>
+                <li>Hamburgers.</li>
+                <li>Hot Dogs.</li>
+                <li>Salads.</li>
+                <li>Milkshakes.</li>
+                <li>Fish Fingers.</li>
+                <li>Pizza.</li>
+                <li>Ice Cream.</li>
+                <li>Soft Drinks.</li>
+                <li>Fruit Juices.</li>
+                <li>Coffee.</li>
+                <li>Tea.</li>
+                <li>Water.</li>
+                <li>Shawarma.</li>
+                <li>Gyros.</li>
+            </ul>
+        </p>You can eat while enjoying the view of the landscape or while waiting for your car to be washed. We also have outdoor seating available for those who prefer to dine outside. Our kitchen is open during our regular business hours, so feel free to stop by and try our delicious food and drinks!</p> 
+        <h2>Car Wash Services.</h2>
+        <p>We offer a variety of car wash services to meet your needs. Our services include:
+            <ul>
+                <li>Basic Wash: A quick and affordable wash that includes a thorough exterior cleaning.</li>
+                <li>Deluxe Wash: A more comprehensive wash that includes both exterior and interior cleaning.</li>
+                <li>Premium Wash: Our most extensive wash that includes a deep clean of both the exterior and interior, as well as waxing and detailing services.</li>
+                <li>Self-Service Wash: For those who prefer to wash their own car, we have a self-service area equipped with high-pressure hoses, soap dispensers, and drying stations.</li>
+            </ul>
+        </p>Our car wash services are designed to leave your vehicle looking clean and shiny. We use high-quality cleaning products and equipment to ensure that your car receives the best care possible. Whether you choose our basic wash or our premium wash, you can trust that your car will be in good hands at The Birdhouse Carwash.</p>
+        <p>In addition to our standard car wash services, we also offer waxing and detailing services to keep your vehicle looking its best.</p>
+        <h3>Waxing Services.</h3>
+        <p>Our waxing services provide an extra layer of protection for your car's paint and help maintain its shine. We use high-quality wax products that are designed to protect your car from the elements and keep it looking glossy. Our waxing services include:
+            <ul>
+                <li>Basic Wax: A quick application of wax to provide a protective layer and enhance the shine of your car.</li>
+                <li>Deluxe Wax: A more thorough waxing service that includes a deeper clean and a longer-lasting protective layer.</li>
+                <li>Premium Wax: Our most comprehensive waxing service that includes a deep clean, multiple layers of wax, and a high-gloss finish.</li>
+            </ul>
+        </p>Our waxing services are designed to keep your car looking its best and protect it from the elements. Whether you choose our basic wax or our premium wax, you can trust that your car will receive the best care possible at The Birdhouse Carwash.</p>
+        <h3>Detailing Services.</h3>
+        <p>Our detailing services provide a deep clean and restoration for your vehicle, both inside and out. We use high-quality products and techniques to ensure that your car looks its best. Our detailing services include:
+            <ul>
+                <li>Basic Detailing: A thorough cleaning of the exterior and interior of your car, including vacuuming, window cleaning, and tire shining.</li>
+                <li>Deluxe Detailing: A more comprehensive detailing service that includes a deeper clean of the interior, as well as paint correction and protection for the exterior.</li>
+                <li>Premium Detailing: Our most extensive detailing service that includes a complete restoration of both the interior and exterior, as well as advanced paint correction and protection techniques.</li>
+            </ul>
+        </p>Our detailing services are designed to restore and maintain the beauty of your vehicle. Whether you choose our basic detailing or our premium detailing, you can trust that your car will receive the best care possible at The Birdhouse Carwash.</p>
+        <p>We also offer special packages that combine our car wash, waxing, and detailing services for a complete car care experience. Our staff is always happy to help you choose the best package for your needs and budget. We look forward to serving you at The Birdhouse Carwash!</p>
+
+    </body>
+</html>    
+
+        
